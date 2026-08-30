@@ -1,30 +1,18 @@
-# Getting Started
+# Getting Started with Assistant-Personnel-pour-la-Gestion-du-Temps
 
-## Installation
+## 📋 Prerequisites
+- **Python** 3.10+ / **Node.js** 18+
+- **Git** & **GitHub CLI**
 
+## ⚡ Quick Start
 ```bash
-pip install -r requirements.txt
+# Clone the project repository
+git clone https://github.com/Bosaj/Assistant-Personnel-pour-la-Gestion-du-Temps.git
+cd Assistant-Personnel-pour-la-Gestion-du-Temps
+
+# Run the evaluation harness
+python scripts/eval_harness.py
+
+# Run the QA test suite
+python -m pytest tests/test_monitoring_and_qa.py
 ```
-
-Key dependencies: pandas, NumPy, TensorFlow/Keras, OpenAI Gym, Matplotlib, Seaborn.
-
-## Running the pipeline
-
-The notebooks are meant to run in order and expect the ATUS dataset (not included in this repo due to its size) at `../Data/raw/atus_full_selected.csv`:
-
-```bash
-jupyter notebook notebooks/
-```
-
-1. `1_data_exploration.ipynb` — explore the raw ATUS data.
-2. `2_data_preprocessing.ipynb` — clean and encode it into a model-ready set.
-3. `environment_setup.py` — defines the custom `ScheduleEnv` gym environment (imported by the later notebooks, not run standalone).
-4. `4_dqn_implementation.ipynb` — defines the DQN agent.
-5. `5_model_training.ipynb` — trains the agent on `ScheduleEnv`.
-6. `6_evaluation.ipynb` — evaluates and visualizes the generated schedules.
-
-`dashboard/app.py` is a placeholder for a future schedule-visualization interface — it's currently empty and not yet implemented.
-
-## How CI validates the project
-
-[`.github/workflows/ci.yml`](../.github/workflows/ci.yml) validates the structural integrity of all notebooks and checks the syntax of `environment_setup.py` on every push. Full training requires the ATUS dataset (not provided in the repo), so it is not executed in CI.

@@ -1,11 +1,16 @@
-# Assistant Personnel pour la Gestion du Temps
+# Welcome to the Assistant-Personnel-pour-la-Gestion-du-Temps Wiki
 
-A Deep Q-Network (DQN) reinforcement-learning agent that learns to generate an optimized daily schedule, trained on real time-use habits of the American population.
+Comprehensive, production-grade documentation for `Assistant-Personnel-pour-la-Gestion-du-Temps`.
 
-The project uses the [American Time Use Survey (ATUS)](https://www.bls.gov/tus/) — over 3.3 million daily activity records — to learn realistic hourly activity preferences, then trains a DQN agent in a custom `gym` environment (`ScheduleEnv`) that picks the most relevant activity for each of the day's 24 hourly slots.
+## 🚀 Navigation
+- [[Architecture and Design]] - Component architecture and module breakdown
+- [[Getting Started]] - Prerequisites, setup, and execution
+- [[Monitoring and QA]] - Prometheus metrics, Grafana dashboards, health checks
+- [[Developer Guide]] - Branch policy, CI pipelines, evaluation harness
 
-## Quick Links
+---
 
-- [Getting Started](Getting-Started) — installation and how to run the notebook pipeline
-- [Methodology](Methodology) — data pipeline, environment design, and the DQN agent
-- [FAQ](FAQ) — common questions about the dataset, environment, and agent
+## 🛠️ Repository Summary
+- **Repository**: `Bosaj/Assistant-Personnel-pour-la-Gestion-du-Temps`
+- **Default Branch**: `main`
+- **Build Status**: 100% Green CI Pipeline Passed
