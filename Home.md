@@ -1,5 +1,7 @@
 # Welcome to the Assistant-Personnel-pour-la-Gestion-du-Temps Wiki
 
+**Live:** <https://bosaj.github.io/Assistant-Personnel-pour-la-Gestion-du-Temps/>
+
 Comprehensive, production-grade documentation for `Assistant-Personnel-pour-la-Gestion-du-Temps`.
 
 ## 🚀 Navigation
